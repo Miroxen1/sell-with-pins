@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://miroxen1.github.io/sell-with-pins/sitemap.xml
